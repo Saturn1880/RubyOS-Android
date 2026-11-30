@@ -1,0 +1,1 @@
+First Android Edition release: the full RubyOS 5.9.34 system fitted to a phone — full-screen apps, a compact phone taskbar and app menu, and a denser home-screen icon grid. Includes the new App Update system (Settings → App Update imports update files and double-checks every app) and Ruby Isle's Pay the Buy.

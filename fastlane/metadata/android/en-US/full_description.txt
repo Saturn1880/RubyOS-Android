@@ -1,0 +1,15 @@
+RubyOS is a complete little operating system that runs right on your phone. Open it and you get a full desktop with a taskbar and app menu, filled with working programs:
+
+• Ruby Notes, Docs, Sheets and Slides for writing and schoolwork
+• Ruby Mail, Calendar, Drive and Files to stay organised
+• A Game Launcher with 30 games — including Ruby Isle, a 3D island survival adventure, Ruby Clicker, Snake, Tetris and more
+• Ruby Browser, Ruby Earth maps, Weather, Calculator, Terminal and more
+• Ruby AI, your built-in assistant
+• An Authenticator for your two-factor codes
+• Themes everywhere — recolour the whole OS, earn Rubies every day, and unlock more looks in the Store
+
+RubyOS works offline: everything lives on your device, in this one app. No account, no ads, no tracking.
+
+This Android Edition fits the whole OS to your phone: apps open full-screen, the taskbar and app menu are sized for thumbs, and Settings identifies the build as the Android Edition.
+
+Made by Wyatt (Saturn1880).
